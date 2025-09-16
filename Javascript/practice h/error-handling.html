@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error Handling</title>
+</head>
+<body>
+    <script>
+
+        try{
+        //   const num = 10/2;
+        //   console.log("The number is:" + num);
+ const name = null;
+ const upperCase = name.toUpperCase();
+ console.log("The uppercase value is ", upperCase);
+
+        }
+        catch(error) {
+console.log("Error is:", error.message);
+        }
+        finally{
+            console.log("Program Ended.");
+        }
+    </script>
+</body>
+</html>

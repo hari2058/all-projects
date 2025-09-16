@@ -1,0 +1,48 @@
+h1 {
+  color: darkmagenta;
+  text-align: center;
+  text-transform: uppercase;
+}
+#city {
+  background-color: brown;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.cities {
+  background-color: lightgreen;
+  color: white;
+  margin: 10px;
+  padding: 10px;
+  text-align: center;
+}
+@media screen and (max-width:500px) {
+
+    h1 {
+    color: green;
+    text-align: right;
+    text-transform: lowercase;
+  }
+  #city {
+    flex-direction: column;
+  }
+  .cities {
+    background-color: aqua;
+    color: black;
+  }
+}
+/* @media only screen and (max-width: 600px) {
+  h1 {
+    color: green;
+    text-align: right;
+    text-transform: lowercase;
+  }
+  #city {
+    flex-direction: column;
+  }
+  .cities {
+    background-color: aqua;
+    color: black;
+  }
+} */

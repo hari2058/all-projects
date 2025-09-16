@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-commerce</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      h1 {
+        text-align: left;
+      }
+      .product-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+      .card {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 16px;
+        width: 300px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+      .card h3 {
+        color: #068906;
+        margin-bottom: 10px;
+      }
+      .card p {
+        font-size: 14px;
+      }
+      .price {
+        font-weight: bold;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>E-commerce</h1>
+    <div class="product-grid" id="product-container"></div>
+
+    <script>
+      const container = document.getElementById("product-container");
+      const url = "https://fakestoreapi.com/products";
+
+      async function getData() {
+        const response = await fetch(url);
+        const info = await response.json();
+
+        info.forEach((product) => {
+          const card = document.createElement("div");
+          card.className = "card";
+          card.innerHTML = `
+            <h3>${product.title}</h3>
+            <p>${product.description}</p>
+            <p class="price">Price: $${product.price}</p>
+          `;
+          container.appendChild(card);
+        });
+        
+      }
+      
+      getData();
+
+      //   const container = document.getElementById("product-container");
+
+      //  fetch("https://fakestoreapi.com/products")
+      //     .then((response) => response.json())
+      //     .then((data) => {
+      //       data.forEach((product) => {
+      //         const card = document.createElement("div");
+      //         card.className = "card";
+      //         card.innerHTML = `
+      //         <h3>${product.title}</h3>
+      //         <p>${product.description}</p>
+      //         <p class="price">Price: $${product.price}</p>
+      //       `;
+      //         container.appendChild(card);
+      //       });
+      //     })
+      //     .catch((error) => {
+      //       container.innerHTML = "<p>Failed to load products.</p>";
+      //       console.error("Fetch error:", error);
+      //     });
+    </script>
+  </body>
+</html>

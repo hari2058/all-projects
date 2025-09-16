@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>conditional</title>
+  </head>
+  <body>
+    <!-- <script>
+      const age = prompt("Enter your age:");
+      if (age >= 18) {
+        document.write("you can vote");
+      } else {
+        document.write("you cannot vote");
+      }
+      //use switch same as if conditional
+
+
+    </script> -->
+
+    <!-- <script>
+        const name = 50 ;
+        for ( i=1;i < name; i++ ){
+            document.write ("hari" + "<br>") ;
+        }
+    </script> -->
+
+    <!-- <script>
+       
+        for (let i = 1; i <= 10; i++) {
+          document.write("Hello XYZ" + "<br>");
+        }
+
+
+        //while and do while 
+
+
+      </script> -->
+
+    <script>
+      //   const Num = prompt("Enter any number:");
+      //   for (let i = 1; i <= 10; i++) {
+      //     let number = Num * i;
+      //     document.write(Num + "*" + i + "=" + number + "<br>");
+      //   }
+
+      //odd even wala h/w
+
+      // const num1 = Number(prompt("Enter any 1st number:"));
+      // const num2 =  Number(prompt("Enter any 2nd number:"));
+      // function addition(num1, num2) {
+      //   sum = num1 + num2;
+      //   document.write(sum + "<br>");
+      // }
+      // addition(num1 , num2);
+
+      //arrow
+
+      // const x = Number(prompt("Enter 1st number:"));
+      // const y = Number(prompt ( "Enter 2nd number:"));
+      // const sum = (x , y) => {
+      //   const result = x + y;
+      //   document.write("The sum is ", result);
+      // };
+      // sum(x , y);
+
+      // const sum = ( x = 1 , y = 4) => x + y ;
+      // document.write (sum ());
+
+      //ternary
+
+      // const num = Number(prompt("Enter any number:"));
+      // result = ( num % 2 == 0 ) ? "It is an even number" : " It is a odd number";
+      // document.write(result);
+
+      //   for ( i = 1 ; i <= 6; i++)
+      //   {
+      //     for ( j = 0 ; j < i; j++)
+      //     {
+      //       document.write("*");
+      //     }
+      // document.write("<br>");
+      //   }
+
+      //  const name = prompt("Enter any word:");
+      //  for (i = 1; i <= name.length; i++) {
+      //    name1 = "";
+      //    for (j = 0; j < i; j++) {
+      //      name1 += name[j];
+      //    }
+      //    document.write(name1 + "<br>");
+      //  }
+
+      //   const name = prompt("Enter any word:");
+      //  for (i = name.length; i >= 1; i--) {
+      //    name1 = "";
+      //    for (j = 0; j < i; j++) {
+      //      name1 += name[j];
+      //    }
+      //    document.write(name1 + "<br>");
+      //  }
+
+      // const symbol = "5";
+      // for (i=0 ; i<=symbol; i++){
+      //   symbol1 = "";
+      //   space = "     ";
+
+      //   for ( j =symbol; j>i; j--){
+      //     symbol1 += " ";
+      //   }
+      //  for ( k = 1; k<=i; k++){
+      //   symbol1 += "*";
+      //  }
+      //  document.write( symbol1 )
+      // }
+
+      // let name = prompt("enter your name");
+      // for (i = name.length ; i >= 0; i--) {
+      //   let text = " ";
+      //   for (j = 0; j < i; j++) {
+      //     text += name[j];
+      //   }
+      //   document.write(text + "<br>");
+      // }
+
+      //Write a program to create an car object whose car type is Honda, model is 500, color is red?
+
+      // let car = {
+      //   type: "Honda",
+      //   model: "500",
+      //   color: "red",
+      //   fullname:function(){
+      //     return this. type + " " + this.model;
+      //   }
+      // };
+      // document.write(
+      //   "Car type is " +
+      //     car.type +
+      //     "<br>" +
+      //     "Car model is " +
+      //     car.model +
+      //     "<br>" +
+      //     "Car color  is " +
+      //     car.color + "<br>" + car.fullname(),
+      // );
+
+      //Q4. Write a ts program to create a student object using interface?
+      // interface IStudent {
+      //   id: number;
+      //   name: string;
+      //   address: string;
+      // }
+
+      // let student = {
+      //   id: 1,
+      //   name: "Ram",
+      //   address: "Butwal",
+      // };
+      // document.write(student.name);
+
+      //Wite a ts program to create array of students object having id, name and age(optional) using interface?
+
+      const students = [
+        {
+          id: 1,
+          name: Ram,
+          age: 20,
+        },
+        {
+          id: 1,
+          name: "Ram",
+          age: 21,
+        },
+        {
+          id: 1,
+          name: "shyam",
+          age: 22,
+        },
+        {
+          id: 1,
+          name: "sita",
+          age: 23,
+        },
+        {
+          id: 1,
+          name: "gita",
+          age: 24,
+        },
+      ];
+
+      students.map((student) => {
+        document.write(
+          ` student id no is: ${student.id} and student name is: ${student.name} ` + "<br>"
+        );
+      });
+    </script>
+  </body>
+</html>

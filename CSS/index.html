@@ -1,0 +1,59 @@
+<html>
+  <head>
+    <style>
+      span.a {
+        display: inline;
+        padding: 0px 25px;
+        margin: 0px 25px;
+        border: 1px solid blue;
+        background-color: greenyellow;
+      }
+      span.b {
+        display: inline-block;
+        width: 100px;
+        height: 50px;
+        padding: 15px;
+        margin: 15px;
+        border: 1px solid purple;
+        background-color: brown;
+      }
+      span.c {
+        display: block;
+        width: 100px;
+        height: 100px;
+        padding: 5px;
+        margin: 5px;
+        border: 1px solid red;
+        background-color: aqua;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The display Property</h1>
+
+    <h2>display: inline</h2>
+    <div>
+      Lorem ipsum dolor <span class="a">Aliquam</span>
+      <span class="a">venenatis</span> sit amet, consectetur adipiscing elit.
+      Vestibulum consequat scelerisque elit sit amet consequat. Aliquam erat
+      volutpat. gravida nisl sit amet facilisis. Nullam cursus fermentum velit
+      sed laoreet.
+    </div>
+
+    <h2>display: inline-block</h2>
+    <div>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum
+      consequat scelerisque elit sit amet consequat. Aliquam erat volutpat.
+      <span class="b">Aliquam</span> <span class="b">venenatis</span> gravida
+      nisl sit amet facilisis. Nullam cursus fermentum velit sed laoreet.
+    </div>
+
+    <h2>display: block</h2>
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum
+      consequat scelerisque elit sit amet consequat. Aliquam erat volutpat.
+      <span class="c">Aliquam</span> <span class="c">venenatis</span> gravida
+      nisl sit amet facilisis. Nullam cursus fermentum velit sed laoreet.
+    </p>
+  </body>
+</html>

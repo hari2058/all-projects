@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+ 
+
+
+
+   
+  </head>
+  <body>
+
+<script>
+      //if else
+      // const year = prompt("enter your birth year:");
+      // if ( year <= 2006 ){
+      //     document.write("You are eligible to vote.");
+      // }
+      // else {
+      //     document.write("You are not eligible to vote.");
+      // }
+
+      //switch
+
+      // const age = prompt("Enter your age :");
+      // switch (age >= 18){
+      //     case 0:
+      //         age = "you can vote.";
+      //         break;
+      //         case 1:
+      //             age
+      // }
+
+      // const day = prompt("Enter a number.");
+      // let today;
+      // switch (true) {
+      //   case day == 1:
+      //     today = "Today is Sunday.";
+      //     break;
+      //   case day == 2:
+      //     today = "Today is Monday.";
+      //     break;
+      //   case day == 3:
+      //     today = "Today is Tuesday.";
+      //     break;
+      //   case day == 4:
+      //     today = "Today is Wednesday.";
+      //     break;
+      //     case day == 5:
+      //     today = "Today is Thrusday.";
+      //     break;
+      //     case day == 6:
+      //     today = "Today is Friday.";
+      //     break;
+      //     case day == 7:
+      //     today = " Today is Saturday.";
+      //     break;
+      //     default:
+      //       today = day + "  is not a day."
+      // }
+      // document.write( today);
+      // switch practice is finished here .
+
+      // Odd Even practice from here.
+
+      // const num = prompt("Enter a number:");
+      // if (num % 2 == 0) {
+      //   document.write("Given number is even.");
+      // } else {
+      //   document.write("Given number is odd.");
+      // }
+
+      // const num = prompt("enter any number.");
+      // for (i = 1; i < +num; i++) {
+      //   if (i % 2 == 0) {
+      //     document.write(i + " is even." + "<br>");
+      //   } else {
+      //     document.write(i + " is odd." + "<br>");
+      //   }
+      // }
+
+      // odd even completed.
+
+      //while and do while loop
+
+      // let i = 0;
+      // do {
+      //   document.write("this is  hari bhandari" + "<br>");
+      //   i++;
+      // } while (i <= 10);
+
+      // -Write a program to find the greatest and smallest number in [10, 2, 7, 77, 100]?
+
+      // let number = [10, 2, 7, 77, 100];
+      // let greatest = number[0];
+      // let smallest = number[0];
+
+      // for (i = 0; i < number.length; i++) {
+      //   if (number[i] > greatest) {
+      //     greatest = number[i];
+      //   }
+      //   if (number[i]<smallest){
+      //     smallest = number[i];
+      //   }
+      // }
+      // document.write(greatest + " is the greatest number." + "<br>");
+      // document.write(smallest + " is the smallest number."+ "<br>");
+
+      // -Write a program to find largest number among three numbers entered by user?
+
+      // const number1 = prompt("Enter 1st number: ");
+      // const number2 = prompt("Enter 2nd number: ");
+      // const number3 = prompt("Enter 3rd number: ");
+      // let greatest;
+
+      // if (number1 > number2 && number1 > number3) {
+      //   greatest = number1;
+      // } else if (number2 > number1 && number2 > number3) {
+      //   greatest = number1;
+      // } else {
+      //   greatest = number3;
+      // }
+      // document.write("The largest number is: " + greatest + "<br>");
+
+           // -Write a program to check whether user entered string is palindrome or not?
+
+      // const string = prompt("enter a string:");
+
+      // function check(string) {
+      //   let cleaned = string.toLowerCase().replace(/[^a-z0-9]/g, "");
+      //   let reversed = cleaned.split("").reverse().join("");
+
+      //   if (cleaned === reversed) {
+      //     document.write("Entered string is Palindrome");
+      //   } else {
+      //     document.write("Entered string is not a Palindrome");
+      //   }
+      // }
+      // check(string);
+      
+
+    
+//Write a program to create a function for addition of two number using javascript and typescript?
+
+
+// "use strict";
+// //Write a program to create a function for addition of two number using javascript and typescript?
+// let a;
+// let b;
+// a = prompt("Enter 1st number: ");
+// b = prompt("Enter 1st number: ");
+// let c = a + b;
+// document.write("The sum if number is " + c );
+
+
+  // const Num = prompt("Enter any number:");
+  //       for (let i = 1; i <= 10; i++) {
+  //         let number = Num * i;
+  //         document.write(Num + "*" + i + "=" + number + "<br>");
+  //       }
+
+
+
+//   function printRightAlignedTriangle(rows) {
+//   for (let i = 1; i <= rows; i++) {
+//     let spaces = ' '.repeat(rows - i);
+//     let stars = '*'.repeat(i);
+//     document.write(spaces + stars );
+//   }
+// }
+// printRightAlignedTriangle(6);
+
+
+
+
+
+// let name = "*****";
+//       for (i = name.length; i >= 0; i--) {
+//         let text = " ";
+//         for (j = 0; j < i; j++) {
+//           text += name[j];
+//         }
+//         document.write(text + "<br>");
+//       }
+
+
+// let name = "*****";
+ 
+
+//   for (let i = 1; i <= name.length; i++) {
+//     let text = "";
+
+//     // Add spaces for right alignment
+//     for (let space = 0; space < name.length - 1; space++) {
+//       text += " ";
+//     }
+
+//     // Add stars
+//     for (let j = 0; j < i; j++) {
+//       text += name[j];
+//     }
+
+//     document.write(text + "<br>");
+//   }
+// let rows = 6;
+
+// for (let i = 1; i <= rows; i++) {
+//   let spaces = '&nbsp;'.repeat(rows - i); // HTML non-breaking spaces
+//   let stars = '*'.repeat(i);
+//   document.write(spaces + stars + "<br>");
+// }
+
+for (let i = 1; i <= 7; i++) {
+            let result = "";
+            for (let j = 1; j <= 7 - i; j++) {
+                result += "&nbsp;&nbsp;&nbsp;";
+            }
+            for (let k = 1; k <= i; k++) {
+                result += "* ";
+            }
+          
+              document.write(result + "<br>");
+            }
+
+     </script>
+  </body>
+</html>

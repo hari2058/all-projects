@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // function updateTime() {
+      //   const time = new Date();
+      //   document.body.innerHTML = "";
+      //   document.write("Time is: " + time.toLocaleTimeString());
+      // }
+      // updateTime();
+      // setInterval(updateTime, 5000);
+
+      // document.write(1);
+      // setTimeout(()=>{
+      //   document.write(2)
+
+      // },2000);
+      // document.write(3)
+
+      // Synchronous function that accepts a callback
+      // function greet(name, callback) {
+      //   document.write("Hello, " + name + "!");
+      //   callback();
+      // }
+
+      // // Define a callback function
+      // function sayGoodbye() {
+      //   document.write("Goodbye!");
+      // }
+
+      // // Call the function with the callback
+      // greet("Alice", sayGoodbye);
+
+      // // Asynchronous function that accepts a callback
+      // function fetchData(callback) {
+      //   document.write("Fetching data...");
+      //   setTimeout(() => {
+      //     document.write("Data fetched!");
+
+      //   }, 2000);
+      //   callback(); // Simulate a 2 second data fetching time
+      // }
+
+      // // Define a callback function
+      // function processData() {
+      //   document.write("Processing data...");
+      // }
+
+      // // Call the function with the callback
+      // fetchData(processData);
+
+      // Create a promise that resolves after 2 seconds
+      // let myPromise = new Promise((resolve, reject) => {
+      //   setTimeout(() => {
+      //     reject("Promise rejected!");
+      //   }, 1000);
+      // });
+
+      // // Consume the promise
+      // myPromise
+      //   .then((message) => {
+      //     document.write("success ", message); // Output after 2 seconds: Promise resolved!
+      //   })
+      //   .catch((error) => {
+      //     document.write("error ", error);
+      //   });
+
+      // Function that returns a promise that resolves after a delay
+      function delay(ms) {
+        return new Promise((resolve) => {
+          setTimeout(resolve, ms);
+        });
+      }
+
+      // Chain promises
+      delay(1000) // Step 1: wait for 1 second
+        .then(() => {
+          console.log("Step 1 complete");
+          return delay(2000); // Step 2: wait for 2 seconds
+        })
+        .then(() => {
+          console.log("Step 2 complete");
+          return delay(1000); // Step 3: wait for 1 second
+        })
+        .then(() => {
+          console.log("Step 3 complete");
+          // Continue chaining if needed
+        })
+        .catch((error) => {
+          console.error("An error occurred:", error);
+        });
+    </script>
+  </body>
+</html>

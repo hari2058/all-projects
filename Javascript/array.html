@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //   const student = ["ram", "shyam", "hari", "sita", "gita"];
+      //accessing the array and element.
+      // document.write(student + "<br>");
+      // document.write(
+      //     student[0] + "<br>",
+      //     student[3]+ "<br>",
+      //     student[student.length-1]
+      //     + "<br>"
+      // );
+
+      //changing the element
+
+      // student[0] = "meena";
+      // document.write(student[0]+ "<br>");
+      // document.write(student.length + "<br>")
+
+      //sorting and reverse
+      // document.write(student.sort() + "<br>");
+      // document.write(student.reverse() + "<br>");
+
+      //pushing or adding
+
+      // student.push("rita");
+      // document.write(student +"<br>");
+
+      // student.pop();
+      // document.write(student + "<br>");
+
+      //shift and unshift
+      //   student.shift("");
+      //   document.write(student + "<br>");
+
+      //   student.unshift("nita");
+      //   document.write(student + "<br>");
+
+      //converting array to string
+
+      //   let newString = student.tostring();
+      //   document.write(newString + " " + typeof newString + "<br>");
+
+      //   const age = [ 18, 12, 19, 20, 30, 13];
+      //   const studentAge = student.concat(age);
+      //   document.write(studentAge + "<br>");
+
+      //   Write a program to display multiple student name, age and
+      //   address using object,array and map function?
+
+      //map function
+
+      // const students = [
+      //   {
+      //     id: 1,
+      //     name: "hari",
+      //     age: 20,
+      //     address: "butwal",
+      //   },
+      //   {
+      //     id: 2,
+      //     name: "ram",
+      //     age: 21,
+      //     address:"manigram",
+      //   },
+      //   {
+      //     id: 3,
+      //     name: "shyam",
+      //     age: 22,
+      //     address: "nayamil"
+      //   },
+      //   {
+      //     id: 4,
+      //     name: "sita",
+      //     age: 23,
+      //     address: "tilottama",
+      //   },
+
+      // ];
+
+      // students.map((student) => {
+      //   document.write(
+      //     `Student roll no: ${student.id} and student name is ${student.name}` +
+      //       "<br>"
+      //   );
+
+      // });
+
+      //spread operator( ... )
+
+      //   const num1 = [1, 2, 3, 4, 5];
+      //   const string1 = ["a", "b", "c", "d", "e"];
+      //   const spread_operator = [...num1, ...string1];
+      //   document.write(spread_operator + "<br>");
+      //   const [a, b, c, ...rest] = num1;
+      //   document.write(a + " " + b + " " + c + " " + rest);
+      //
+
+      // let obj1 = { name: "hari", id: 1 };
+      // let obj2 = obj1;
+      // document.write("First obj1 ", obj1.name + " " + obj1.id + " " + "<br>");
+      // document.write("First obj2 ", obj2.name + " " + obj2.id + " " + "<br>");
+      // obj2.id = 2;
+      // document.write("First obj1 ", obj1.name + " " + obj1.id + " " + "<br>");
+      // document.write("First obj2 ", obj2.name + " " + obj2.id + " " + "<br>");
+      // obj1.id = 3;
+      // document.write("First obj1 ", obj1.name + " " + obj1.id + " " + "<br>");
+      // document.write("First obj2 ", obj2.name + " " + obj2.id + " " + "<br>");
+
+      // let obj = { name: "Hari", id: 1 };
+      // let obj2 = { ...obj };
+      // document.write("First object ", obj.name + " " + obj.id + "<br>");
+      // document.write("First obj2 ", obj2.name + " " + obj2.id + " " + "<br>");
+      // obj2.id = 2;
+      // document.write("First object ", obj.name + " " + obj.id + "<br>");
+      // document.write("First obj2 ", obj2.name + " " + obj2.id + " " + "<br>");
+      // obj.id = 3;
+      // document.write("First object ", obj.name + " " + obj.id + "<br>");
+      // document.write("First obj2 ", obj2.name + " " + obj2.id + " " + "<br>");
+
+      //     const months = [
+      //   "jan",
+      //   "feb",
+      //   "mar",
+      //   "apr",
+      //   "may",
+      //   "jun",
+      //   "jul",
+      //   "aug",
+      //   "sep",
+      //   "oct",
+      //   "nov",
+      //   "dec",
+      // ];
+      // const days = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+      // let dateOfBirth = new Date("2000-06-21");
+      // const day = days[dateOfBirth.getDay()];
+      // const month = months[dateOfBirth.getMonth()];
+      // const year = dateOfBirth.getFullYear();
+
+      // document.write("day :", day);
+      // document.write("month :", month);
+      // document.write("year :", dateOfBirth.getFullYear());
+
+      // const timeout = setTimeout(mygreeting, 4000);
+      // function mygreeting(){
+      //   alert("Welcome")
+      // }
+
+      const jsonobject = {
+        name: "Ram",
+        age: 15,
+        address: "Butwal",
+      };
+      const jsonString = JSON.stringify(jsonobject);
+      document.write(JsonString);
+    </script>
+  </body>
+</html>
